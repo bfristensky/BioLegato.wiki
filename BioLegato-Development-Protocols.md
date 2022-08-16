@@ -1,5 +1,9 @@
 # BioLegato Development Protocols
 
+## NetBeans IDE
+
+[Apache NetBeans](https://netbeans.apache.org/) is one of the most popular IDEs among Java developers. For consistency among developers, all BioLegato developers are expected to use NetBeans. The BioLegato directory tree includes all metadata files for use with NetBeans. When you clone the project, it can immediately be opened as a NetBeans project.
+
 ## Creating a new release
 
 ### Changing the version number
