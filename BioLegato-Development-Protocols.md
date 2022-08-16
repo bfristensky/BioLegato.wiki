@@ -8,7 +8,7 @@ In NetBeans, the version number is set in three files.
 
 **src/ants.properties**
 
-`app.version=1.0.6`
+`app.version=1.1.1`
 
 During a build, the ant script tells ant to replace variables in the source
 code such as @VERSION@ with the values from this file. New .java files are
@@ -19,7 +19,7 @@ that actually get compiled.
 
 There are two lines where this needs to be changed. Both look like
 
-`            <name>BioLegato-1.0.6/name>`
+`            <name>BioLegato-1.1.1/name>`
 
 **src/nbprojects/nbjdk.xml**
 
