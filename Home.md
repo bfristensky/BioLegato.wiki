@@ -13,4 +13,7 @@ BioLegato makes it easy to point and click through complex analytical pipelines,
 
 ## Links
 
+[Alvare GGM, Roche-Lima A, Fristensky B (2012) BioPCD - A Language for GUI Development Requiring a Minimal Skill Set Int. J. Computer Appl. 57:9-16](https://www.ijcaonline.org/archives/volume57/number6/9117-3273).  doi: 10.5120/9117-3273 
+
+
 
