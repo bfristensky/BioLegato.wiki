@@ -10,9 +10,13 @@ The best way to get an idea of the look and feel of BioLegato is to try it yours
 **Development** - Should be a functional version of BioLegato with one or more new features that have been merged from Feature branches<br>
 **Feature** - Each new feature will be a branch off of the development branch. A feature branch should contain commits from different stages in adding new feature. It is not guaranteed to work or even compile.
 
-## Creating a new release
+## The BioLegato Code base
 
-### Changing the version number
+
+
+### Creating a new release
+
+#### Changing the version number
 
 In NetBeans, the version number is set in three files. 
 
