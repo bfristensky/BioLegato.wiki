@@ -1,5 +1,0 @@
-* [BioLegato: A progammable, general purpose GUI](https://github.com/bfristensky/BioLegato/wiki#biolegato-developers-wiki)
-**[BioLegato brings Object-Oriented principles to the user experience](https://github.com/bfristensky/BioLegato/wiki#biolegato-brings-object-oriented-principles-to-the-user-experience)
-* BioLegato applications tie together data and the methods that work on that data
-* [Becomming a BioLegato developer](https://github.com/bfristensky/BioLegato/wiki#becoming-a-biolegato-developer)
-* [Links](https://github.com/bfristensky/BioLegato/wiki#links)
