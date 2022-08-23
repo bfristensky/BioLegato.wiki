@@ -17,6 +17,10 @@ For each type of data, you can create a new BioLegato application by combining a
 ![](http://home.cc.umanitoba.ca/~psgendb/birchhomedir/BIRCHDEV/public_html/About/BioLegatoApplications.png)
 Examples of BioLegato applications. From top to bottom: blnfetch - BLAST results, retrieves hits from NCBI; blpalign - analysis of multple protein alignmens; blncbi - build queries to find sequences at NCBI; blreads - preprocessing and quality control of NGS reads; genome and transcriptome assembly.
 
+### How to add programs to a BioLegato application
+BioLegato calls programs that run as external jobs. In essence, any program can be run from BioLegato. Programs can run on a local server, or as a remote web service. Output is returned to the user's desktop in the appropriate viewer.
+![](http://home.cc.umanitoba.ca/~psgendb/tutorials/bioLegato/overview/biolegato.layers.png)
+
 ## Becoming a BioLegato developer
 
 We welcome applications from potential developers who would like to contribute to the BioLegato project. In particular, we are interested in developers who would like to adapt BioLegato to run programs in other fields in science and engineering. 
