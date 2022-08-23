@@ -19,6 +19,7 @@ Examples of BioLegato applications. From top to bottom: blnfetch - BLAST results
 
 ### How to add programs to a BioLegato application
 BioLegato calls programs that run as external jobs. In essence, any program can be run from BioLegato. Programs can run on a local server, or as a remote web service. Output is returned to the user's desktop in the appropriate viewer.
+As illustrated below, each menu in a BioLegato application is specified in a file. The file contains  code describing widgets to be included in the menu, default values, and a shell command to be executed using the parameters set in the menu.
 ![](http://home.cc.umanitoba.ca/~psgendb/tutorials/bioLegato/overview/biolegato.layers.png)
 
 ## Becoming a BioLegato developer
