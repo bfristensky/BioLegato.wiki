@@ -1,5 +1,6 @@
 # BioLegato Development Protocols
-
+## Try it out
+The best way to get an idea of the look and feel of BioLegato is to try it yourself. The tutorial [Adding features to BioLegato](http://home.cc.umanitoba.ca/~psgendb/tutorials/bioLegato/blmenus/blmenus.html) walks you through downloading BioLegato, trying out a simple demo application using BioLegato, and adding a new function in the PCD language.
 ## NetBeans IDE
 
 [Apache NetBeans](https://netbeans.apache.org/) is one of the most popular IDEs among Java developers. For consistency among developers, all BioLegato developers are expected to use NetBeans. The BioLegato directory tree includes all metadata files for use with NetBeans. When you clone the project, it can immediately be opened as a NetBeans project.
