@@ -2,7 +2,7 @@
 ![working](https://user-images.githubusercontent.com/29512698/184962081-9991f59b-2bca-4ed9-a116-df85a7af9e8c.gif) THIS SITE CURRENTLY UNDER DEVELOPMENT
 
 ## BioLegato: A programmable, general purpose GUI
-![](http://home.cc.umanitoba.ca/~psgendb/birchhomedir/BIRCHDEV/public_html/About/BioLegatoApplications.png)
+![](http://home.cc.umanitoba.ca/~psgendb/tutorials/bioLegato/overview/ShuffleExArrows.png)
 
 BioLegato is a generic graphical user interface (GUI), in essence, a program that runs other programs. Data are displayed and selected in a canvas. A program is chosen from dropdown menus, parameters are set in a pop up menu, and the program launched by issuing a shell command to the system. Thus, any program, from a simple shell script to a complex analytical pipeline, can be launched from BioLegato. 
 
@@ -11,6 +11,11 @@ BioLegato is programmable in the sense that for each external program, a paramet
 BioLegato was written as the graphical user interface for the [BIRCH Bioinformatics System](http://home.cc.umanitoba.ca/~psgendb/). BioLegato can work with many different kinds of data, including sequences, alignments, phylogenetic trees, molecular markers, and NGS sequencing reads.
 
 BioLegato makes it easy to point and click through complex analytical pipelines, such as genome or transcriptome assembly. 
+
+### BioLegato brings Object-Oriented principles to the user experience
+For each type of data, you can create a new BioLegato application by combining a canvas appropriate to the data with external programs that work on that type of data.
+![](http://home.cc.umanitoba.ca/~psgendb/birchhomedir/BIRCHDEV/public_html/About/BioLegatoApplications.png)
+Examples of BioLegato applications. From top to bottom: blnfetch - BLAST results, retrieves hits from NCBI; blpalign - analysis of multple protein alignmens; blncbi - build queries to find sequences at NCBI; blreads - preprocessing and quality control of NGS reads; genome and transcriptome assembly.
 
 ## Becoming a BioLegato developer
 
