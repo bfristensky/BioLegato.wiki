@@ -1,3 +1,5 @@
-=BioLegato: A progammable, general purpose GUI=
-=Becomming a BioLegato developer=
-=Links=
+* BioLegato: A progammable, general purpose GUI
+* How BioLegato displays data and runs external programs
+* BioLegato applications tie together data and the methods that work on that data
+* Becomming a BioLegato developer
+* Links
