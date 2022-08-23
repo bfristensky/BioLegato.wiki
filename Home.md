@@ -1,7 +1,7 @@
 # BioLegato Developers Wiki
 ![working](https://user-images.githubusercontent.com/29512698/184962081-9991f59b-2bca-4ed9-a116-df85a7af9e8c.gif) THIS SITE CURRENTLY UNDER DEVELOPMENT
 
-## About BioLegato
+## BioLegato: A programmable, general purpose GUI
 ![](http://home.cc.umanitoba.ca/~psgendb/birchhomedir/BIRCHDEV/public_html/About/BioLegatoApplications.png)
 
 BioLegato is a generic graphical user interface (GUI), in essence, a program that runs other programs. Data are displayed and selected in a canvas. A program is chosen from dropdown menus, parameters are set in a pop up menu, and the program launched by issuing a shell command to the system. Thus, any program, from a simple shell script to a complex analytical pipeline, can be launched from BioLegato. 
