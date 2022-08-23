@@ -12,7 +12,7 @@ The best way to get an idea of the look and feel of BioLegato is to try it yours
 
 ## The BioLegato Code base
 
-
+_Here is where we will go over the directory structure of the main code modules_
 
 ### Creating a new release
 
