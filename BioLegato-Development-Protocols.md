@@ -4,6 +4,11 @@ The best way to get an idea of the look and feel of BioLegato is to try it yours
 ## NetBeans IDE
 
 [Apache NetBeans](https://netbeans.apache.org/) is one of the most popular IDEs among Java developers. For consistency among developers, all BioLegato developers are expected to use NetBeans. The BioLegato directory tree includes all metadata files for use with NetBeans. When you clone the project, it can immediately be opened as a NetBeans project.
+## Git protocols
+### Branch conventions
+**Main** - Should always have a functional and tested version of BioLegato that could be turned into a stable release<br>
+**Development** - Should be a functional version of BioLegato with one or more new features that have been merged from Feature branches<br>
+**Feature** - Each new feature will be a branch off of the development branch. A feature branch should contain commits from different stages in adding new feature. It is not guaranteed to work or even compile.
 
 ## Creating a new release
 
