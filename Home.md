@@ -1,5 +1,4 @@
 # BioLegato Developers Wiki
-![working](https://user-images.githubusercontent.com/29512698/184962081-9991f59b-2bca-4ed9-a116-df85a7af9e8c.gif) THIS SITE CURRENTLY UNDER DEVELOPMENT
 :[toc]:
 ## BioLegato: A programmable, general purpose GUI
 ![](http://home.cc.umanitoba.ca/~psgendb/tutorials/bioLegato/overview/ShuffleExArrows.png)
