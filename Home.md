@@ -31,7 +31,7 @@ Potential development goals:
 * New features for the PCD language
 * Bug fixes
 
-[BioLegato Development Protocols](https://github.com/bfristensky/BioLegato/wiki/BioLegato-Development-Protocols)
+[BioLegato Development Protocols](https://github.com/bfristensky/BioLegato/wiki/BioLegato-Development-Protocols)<br>
 [[Features]]
 ## Links
 
