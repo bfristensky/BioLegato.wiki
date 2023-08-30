@@ -37,5 +37,6 @@ Potential development goals:
 
 [Alvare GGM, Roche-Lima A, Fristensky B (2012) BioPCD - A Language for GUI Development Requiring a Minimal Skill Set Int. J. Computer Appl. 57:9-16](https://www.ijcaonline.org/archives/volume57/number6/9117-3273).  doi: 10.5120/9117-3273 
 
+Alvare, G., Roche-Lima, A. & Fristensky, B. BioLegato: a programmable, object-oriented graphic user interface. BMC Bioinformatics 24, 316 (2023). [https://doi.org/10.1186/s12859-023-05436-4 https://doi.org/10.1186/s12859-023-05436-4]
 
 
