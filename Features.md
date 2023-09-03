@@ -2,6 +2,13 @@ Each major new capability or modification is referred to as a Feature. Each new 
 
 # Version 1.1.1
 
+## About - Citation for BioLegato paper in BMC Bioinformatics
+The About menu item under Help now has the full literature citation to the BMC Bioinformatics paper.
+<br>
+DataCanvas.java
+
+
+
 ## New Platforms
 We want to add two new platforms to those recognized by BioLegato: macos-arm64 and linux-arm64.<br>
 <br>
