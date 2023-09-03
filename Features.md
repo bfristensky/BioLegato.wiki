@@ -4,7 +4,7 @@ Each major new capability or modification is referred to as a Feature. Each new 
 
 ## About - Citation for BioLegato paper in BMC Bioinformatics
 The About menu item under Help now has the full literature citation to the BMC Bioinformatics paper.
-<br>
+This had to be done separately in the following files:<br><br>
 DataCanvas.java
 
 
