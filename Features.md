@@ -6,3 +6,7 @@ We want to add two new platforms to those recognized by BioLegato: macos-arm64 a
 pcd.jjt - added ARM64 as an architecture<br>
 SystemToken.java - added ARM64 as an architecture<br>
 PCDMenuVisitor - added ARM64 as an architecture<br>
+
+# Export to CSV/TSV no longer encloses cells in double quotes
+Enclosing cells in double quotes was originally in BioLegato for compatability with Excell. Excell now can read fields without quotes. Especially for TSV files, enclosing cells in quotes is unnecessary, and added complexity to reading files. <br>
+TSVFile.java, CSVFle.java - commented out lines that added double quotes to cells.
