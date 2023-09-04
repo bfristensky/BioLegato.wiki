@@ -1,6 +1,6 @@
 Each major new capability or modification is referred to as a Feature. Each new Development release contains one or more new Features.
 
-# Version 1.1.1
+# Version 1.1.2
 
 ## About - Citation for BioLegato paper in BMC Bioinformatics
 The About menu item under Help now has the full literature citation to the BMC Bioinformatics paper.
