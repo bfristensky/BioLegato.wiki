@@ -9,7 +9,7 @@ DataCanvas.java - Changes to this canvas are inherited by other canvases
 
 
 
-## New Platforms
+## New Platform: macos-arm64
 We want to add two new platforms to those recognized by BioLegato: macos-arm64 and linux-arm64.<br>
 <br>
 pcd.jjt - added ARM64 as an architecture<br>
