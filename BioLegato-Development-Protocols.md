@@ -39,6 +39,9 @@ There are two lines where this needs to be changed. Both look like
 
 `<project basedir=".." name="BioLegato-1.1.1">`
 
+This gets us as far as having a new version. To get this version onto github, we need to push it to github, make sure you're on the main branch in github, then goto Releases --> Draft New Release. Create a new tag eg. v1.1.2, and publish as the latest release.
+ WARNING: If you discover problems with the new release, you must delete the release AND the tag and start over. Tags are not just convenient character strings. They contain metadata pointing to specific versions of files at a specific time. See https://stackoverflow.com/questions/77073714/github-uses-adds-old-asset-files-when-creating-new-release
+
 ## Security
 
 We want to ensure that each BioLegato release is safe for the end user and for the developer. We need to establish best practices for code review and code scanning to prevent, for example, Trojan horses or security leaks from being included in a Jar file.
