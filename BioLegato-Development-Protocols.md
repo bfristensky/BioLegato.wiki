@@ -11,21 +11,21 @@ If you don't use Git on a daily basis, its easy to forget how to do things. Ther
 * Once you have authenticated, pushes, commits etc. should just plain work. I find that doing these operations at the command line is often easier than doing it in the IDE.
 * A simplistic working strategy - In the simple case of a single developer, you can get by with just a few simple commands:
 
- git status
+ **git status**
 
 shows whether there are uncommitted changes
 
- git show 
+ **git show** 
 
 prints a detailed summary of diffs
 
-git push
+ **git push**
 
 pushes all changes to the queue for uploading
 
-git commit
+ **git commit**
 
-uploads the changes to Github. They should appear with new timestamps to verify that the changes have taken place.
+uploads the changes to Github. They should appear with new timestamps to verify that the changes have taken place. Before you do a commit, be prepared with a brief description of the new feature. Upon commiting, the vi editor will open and you can paste the description into the top of the edit window.
 
 We're not saying anything about versioning and all the complex Git stuff. These few commands are enough to get by in normal work.
 
