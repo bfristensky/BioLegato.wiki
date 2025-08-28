@@ -9,6 +9,26 @@ The best way to get an idea of the look and feel of BioLegato is to try it yours
 If you don't use Git on a daily basis, its easy to forget how to do things. Therefore, its worth summarizing the key points.
 * To use Git at the command line or in the IDE, you first have to add your public key to the environment at the beginning of your session. At the command line this is "ssh-add $HOME/.ssh/id_ed25519 or similar, depending on which public key you want to use. This key must already be registered on your Github profile. The menu gives you a box to paste your key into. In order to add a Github will ask for 2-factor authentication, such as using the Duo app, so you would need to get a 6 digit code on the Duo app, or enter your Duo authentication password. The Help is pretty good about explaining the process.
 * Once you have authenticated, pushes, commits etc. should just plain work. I find that doing these operations at the command line is often easier than doing it in the IDE.
+* A simplistic working strategy - In the simple case of a single developer, you can get by with just a few simple commands:
+
+ git status
+
+shows whether there are uncommitted changes
+
+ git show 
+
+prints a detailed summary of diffs
+
+git push
+
+pushes all changes to the queue for uploading
+
+git commit
+
+uploads the changes to Github. They should appear with new timestamps to verify that the changes have taken place.
+
+We're not saying anything about versioning and all the complex Git stuff. These few commands are enough to get by in normal work.
+
 ### Branch conventions
 **Main** - Should always have a functional and tested version of BioLegato that could be turned into a stable release<br>
 **Development** - Should be a functional version of BioLegato with one or more new features that have been merged from Feature branches<br>
