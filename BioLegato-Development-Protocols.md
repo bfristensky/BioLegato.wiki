@@ -8,7 +8,7 @@ The best way to get an idea of the look and feel of BioLegato is to try it yours
 ### Working with Git
 If you don't use Git on a daily basis, its easy to forget how to do things. Therefore, its worth summarizing the key points.
 * To use Git at the command line or in the IDE, you first have to add your public key to the environment at the beginning of your session. At the command line this is "ssh-add $HOME/.ssh/id_ed25519 or similar, depending on which public key you want to use. This key must already be registered on your Github profile. The menu gives you a box to paste your key into. In order to add a Github will ask for 2-factor authentication, such as using the Duo app, so you would need to get a 6 digit code on the Duo app, or enter your Duo authentication password. The Help is pretty good about explaining the process.
-*Once you have authenticated, pushes, commits etc. should just plain work. I find that doing these operations at the command line is often easier than doing it in the IDE.
+* Once you have authenticated, pushes, commits etc. should just plain work. I find that doing these operations at the command line is often easier than doing it in the IDE.
 ### Branch conventions
 **Main** - Should always have a functional and tested version of BioLegato that could be turned into a stable release<br>
 **Development** - Should be a functional version of BioLegato with one or more new features that have been merged from Feature branches<br>
@@ -19,6 +19,13 @@ If you don't use Git on a daily basis, its easy to forget how to do things. Ther
 _Here is where we will go over the directory structure of the main code modules_
 
 ### Creating a new release
+
+#### Release conventions
+BioLegato releases use up to 3 digits in the form
+
+ <major_version>.<minor_version>.\<feature\>
+
+Each discrete feature or bug fix would increment the <feature> digit. A collection of several features may merit a <minor_version>. A new <major_version> is only incremented when some fundamental new aspect of BioLegato is introduced. For example, introduction of a new canvas would merit a new <major_version>.
 
 #### Changing the version number
 
