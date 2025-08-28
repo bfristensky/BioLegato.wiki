@@ -5,6 +5,10 @@ The best way to get an idea of the look and feel of BioLegato is to try it yours
 
 [Apache NetBeans](https://netbeans.apache.org/) is one of the most popular IDEs among Java developers. For consistency among developers, all BioLegato developers are expected to use NetBeans. The BioLegato directory tree includes all metadata files for use with NetBeans. When you clone the project, it can immediately be opened as a NetBeans project.
 ## Git protocols
+### Working with Git
+If you don't use Git on a daily basis, its easy to forget how to do things. Therefore, its worth summarizing the key points.
+* To use Git at the command line or in the IDE, you first have to add your public key to the environment at the beginning of your session. At the command line this is "ssh-add $HOME/.ssh/id_ed25519 or similar, depending on which public key you want to use. This key must already be registered on your Github profile. The menu gives you a box to paste your key into. In order to add a Github will ask for 2-factor authentication, such as using the Duo app, so you would need to get a 6 digit code on the Duo app, or enter your Duo authentication password. The Help is pretty good about explaining the process.
+*Once you have authenticated, pushes, commits etc. should just plain work. I find that doing these operations at the command line is often easier than doing it in the IDE.
 ### Branch conventions
 **Main** - Should always have a functional and tested version of BioLegato that could be turned into a stable release<br>
 **Development** - Should be a functional version of BioLegato with one or more new features that have been merged from Feature branches<br>
