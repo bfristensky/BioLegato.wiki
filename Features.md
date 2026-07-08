@@ -1,5 +1,9 @@
 Each major new capability or modification is referred to as a Feature. Each new Development release contains one or more new Features.
 
+# Version 1.1.3
+
+Fixes Issue https://github.com/bfristensky/BioLegato/issues/7 Change case deletes GenBank annotation
+
 # Version 1.1.2
 
 ## About - Citation for BioLegato paper in BMC Bioinformatics
