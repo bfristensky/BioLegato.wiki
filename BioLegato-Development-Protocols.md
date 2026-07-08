@@ -29,7 +29,7 @@ uploads the changes to Github. They should appear with new timestamps to verify 
 
 We're not saying anything about versioning and all the complex Git stuff. These few commands are enough to get by in normal work.
 
-Other useful commands (not an exhaustive list):
+<u>Other useful commands (not an exhaustive list):</u>
 
  **git branch --show-current**
 
