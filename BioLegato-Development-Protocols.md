@@ -29,6 +29,16 @@ uploads the changes to Github. They should appear with new timestamps to verify 
 
 We're not saying anything about versioning and all the complex Git stuff. These few commands are enough to get by in normal work.
 
+Other useful commands (not an exhaustive list):
+
+ **git branch --show-current**
+
+tells the current branch
+
+ **git switch _branch_**
+
+switches to a different branch
+
 ### Branch conventions
 **Main** - Should always have a functional and tested version of BioLegato that could be turned into a stable release<br>
 **Development** - Should be a functional version of BioLegato with one or more new features that have been merged from Feature branches<br>
